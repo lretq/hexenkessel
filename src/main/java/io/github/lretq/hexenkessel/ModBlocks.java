@@ -1,6 +1,6 @@
 package io.github.lretq.hexenkessel;
 
-import io.github.lretq.hexenkessel.blocks.CauldronMountBlock;
+import io.github.lretq.hexenkessel.blocks.CampfireMountBlock;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -10,6 +10,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
@@ -43,8 +44,10 @@ public class ModBlocks {
 
 	public static final Block CAMPFIRE_MOUNT = register(
 		ModBlockIds.CAMPFIRE_MOUNT,
-		CauldronMountBlock::new,
+		CampfireMountBlock::new,
 		BlockBehaviour.Properties.of()
+			.noOcclusion()
+			.lightLevel(CampfireMountBlock.LIGHT_EMISSION)
 	);
 
 	private static BlockBehaviour.Properties cauldronProperties(float destroyTime, float explosionResistance) {
@@ -83,6 +86,7 @@ public class ModBlocks {
 			tab.accept(GOLD_CAULDRON);
 			tab.accept(DIAMOND_CAULDRON);
 			tab.accept(NETHERITE_CAULDRON);
+			tab.accept(CAMPFIRE_MOUNT);
 		});
 	}
 }

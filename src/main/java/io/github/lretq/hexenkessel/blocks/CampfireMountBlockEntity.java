@@ -5,8 +5,8 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 
-public class CauldronMountBlockEntity extends BlockEntity {
-	public CauldronMountBlockEntity(BlockPos worldPosition, BlockState blockState) {
+public class CampfireMountBlockEntity extends BlockEntity {
+	public CampfireMountBlockEntity(BlockPos worldPosition, BlockState blockState) {
 		super(ModBlockEntities.CAMPFIRE_MOUNT_ENTITY, worldPosition, blockState);
 	}
 }

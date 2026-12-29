@@ -1,0 +1,79 @@
+{
+  "variants": {
+    "level=0,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_copper_0"
+    },
+    "level=0,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_diamond_0"
+    },
+    "level=0,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_gold_0"
+    },
+    "level=0,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_netherite_0"
+    },
+    "level=0,tier=none": {
+      "model": "hexenkessel:block/campfire_mount"
+    },
+    "level=1,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_copper_1"
+    },
+    "level=1,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_diamond_1"
+    },
+    "level=1,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_gold_1"
+    },
+    "level=1,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_netherite_1"
+    },
+    "level=1,tier=none": {
+      "model": "hexenkessel:block/campfire_mount"
+    },
+    "level=2,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_copper_2"
+    },
+    "level=2,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_diamond_2"
+    },
+    "level=2,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_gold_2"
+    },
+    "level=2,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_netherite_2"
+    },
+    "level=2,tier=none": {
+      "model": "hexenkessel:block/campfire_mount"
+    },
+    "level=3,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_copper_3"
+    },
+    "level=3,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_diamond_3"
+    },
+    "level=3,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_gold_3"
+    },
+    "level=3,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_netherite_3"
+    },
+    "level=3,tier=none": {
+      "model": "hexenkessel:block/campfire_mount"
+    },
+    "level=4,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_copper_4"
+    },
+    "level=4,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_diamond_4"
+    },
+    "level=4,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_gold_4"
+    },
+    "level=4,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_netherite_4"
+    },
+    "level=4,tier=none": {
+      "model": "hexenkessel:block/campfire_mount"
+    }
+  }
+}

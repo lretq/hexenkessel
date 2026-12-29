@@ -10,7 +10,6 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 
 public class Spoon extends Item {
-	// TODO: remove minecraft cauldron from list, was for testing
 	private static final TagKey<Block> CAULDRONS = TagKey.create(Registries.BLOCK,
 		HexenKessel.id("cauldrons"));
 

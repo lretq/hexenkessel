@@ -1,0 +1,6 @@
+{
+  "parent": "hexenkessel:block/campfire_mount_cauldron_4",
+  "textures": {
+    "3": "hexenkessel:block/copper_cauldron"
+  }
+}

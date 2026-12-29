@@ -1,0 +1,9 @@
+{
+  "replace": true,
+  "values": [
+    "hexenkessel:copper_cauldron",
+    "hexenkessel:diamond_cauldron",
+    "hexenkessel:gold_cauldron",
+    "hexenkessel:netherite_cauldron"
+  ]
+}

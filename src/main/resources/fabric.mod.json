@@ -32,6 +32,9 @@
 			"io.github.lretq.hexenkessel.HexenKessel"
 		],
 		"client": [
+		],
+		"fabric-datagen": [
+			"io.github.lretq.hexenkessel.datagen.HexenKesselDataGenerator"
 		]
 	}
 }

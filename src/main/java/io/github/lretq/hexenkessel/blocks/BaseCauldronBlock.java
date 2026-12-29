@@ -33,14 +33,6 @@ public class BaseCauldronBlock extends Block {
 		registerDefaultState(stateDefinition.any().setValue(LEVEL, 0));
 	}
 
-	public static BlockBehaviour.Properties getDefaultProperties() {
-		return BlockBehaviour.Properties.of();
-	}
-
-	public int getTier() {
-		return tier;
-	}
-
 
 	@Override
 	protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder) {
