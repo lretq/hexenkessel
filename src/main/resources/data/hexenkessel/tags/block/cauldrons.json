@@ -1,0 +1,8 @@
+{
+	"values": [
+		{ "id": "hexenkessel:copper_cauldron", "required": false },
+		{ "id": "hexenkessel:gold_cauldron", "required": false },
+		{ "id": "hexenkessel:diamond_cauldron", "required": false },
+		{ "id": "hexenkessel:netherite_cauldron", "required": false }
+	]
+}

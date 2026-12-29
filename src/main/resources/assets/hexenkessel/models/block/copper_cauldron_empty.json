@@ -2,8 +2,8 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "hexenkessel:item/copper_cauldron",
-		"particle": "hexenkessel:item/copper_cauldron"
+		"0": "hexenkessel:block/copper_cauldron",
+		"particle": "hexenkessel:block/copper_cauldron"
 	},
 	"elements": [
 		{
