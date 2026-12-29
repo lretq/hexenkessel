@@ -1,9 +1,10 @@
 package io.github.lretq.hexenkessel;
 
-import io.github.lretq.hexenkessel.blocks.BaseCauldronBlock;
+import io.github.lretq.hexenkessel.blocks.CauldronMountBlock;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.references.BlockItemId;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -12,53 +13,68 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
+import java.util.function.Function;
+
 public class ModBlocks {
-	public static final Block COPPER_CAULDRON = registerCauldron(
-		ModItemIds.COPPER_CAULDRON,
+	public static final Block COPPER_CAULDRON = register(
 		ModBlockIds.COPPER_CAULDRON,
-		1, 3.0F, 6.0F
+		Block::new,
+		cauldronProperties(3.0F, 6.0F)
 	);
 
-	public static final Block GOLD_CAULDRON = registerCauldron(
-		ModItemIds.GOLD_CAULDRON,
+	public static final Block GOLD_CAULDRON = register(
 		ModBlockIds.GOLD_CAULDRON,
-		2, 3.0F, 6.0F
+		Block::new,
+		cauldronProperties(3.0F, 6.0F)
 	);
 
-	public static final Block DIAMOND_CAULDRON = registerCauldron(
-		ModItemIds.DIAMOND_CAULDRON,
+	public static final Block DIAMOND_CAULDRON = register(
 		ModBlockIds.DIAMOND_CAULDRON,
-		3, 5.0F, 6.0F
+		Block::new,
+		cauldronProperties(5.0F, 6.0F)
 	);
 
-	public static final Block NETHERITE_CAULDRON = registerCauldron(
-		ModItemIds.NETHERITE_CAULDRON,
+	public static final Block NETHERITE_CAULDRON = register(
 		ModBlockIds.NETHERITE_CAULDRON,
-		4, 50.0F, 1200.0F
+		Block::new,
+		cauldronProperties(50.0F, 1200.0F),
+		new Item.Properties().fireResistant()
 	);
 
-	public static Block registerCauldron(ResourceKey<Item> itemKey, ResourceKey<Block> blockKey,
-										int tier, float destroyTime, float explosionResistance) {
-		BlockBehaviour.Properties settings = BlockBehaviour.Properties.of()
-			.setId(blockKey)
+	public static final Block CAMPFIRE_MOUNT = register(
+		ModBlockIds.CAMPFIRE_MOUNT,
+		CauldronMountBlock::new,
+		BlockBehaviour.Properties.of()
+	);
+
+	private static BlockBehaviour.Properties cauldronProperties(float destroyTime, float explosionResistance) {
+		return BlockBehaviour.Properties.of()
 			.strength(destroyTime, explosionResistance)
 			.requiresCorrectToolForDrops()
 			.sound(BlockSoundSets.METAL)
 			.noOcclusion();
+	}
 
-		Block block = new BaseCauldronBlock(tier, settings);
-		Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
+	private static Block register(BlockItemId id, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties) {
+		return register(id, blockFactory, properties, new Item.Properties());
+	}
 
-		Item.Properties properties = new Item.Properties()
-			.setId(itemKey)
-			.useBlockDescriptionPrefix();
+	private static Block register(BlockItemId id, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties blockProperties, Item.Properties itemProperties) {
+		// Create the block instance
+		Block block = register(id.block(), blockFactory, blockProperties);
 
-		// netherite shouldnt burn
-		if (tier == 4) properties.fireResistant();
-
-		Registry.register(BuiltInRegistries.ITEM, itemKey, new BlockItem(block, properties));
+		// Create the block item instance
+		BlockItem blockItem = new BlockItem(block, itemProperties.useBlockDescriptionPrefix().setId(id.item()));
+		Registry.register(BuiltInRegistries.ITEM, id.item(), blockItem);
 
 		return block;
+	}
+
+		private static Block register(ResourceKey<Block> id, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties) {
+		// Create the block instance
+		Block block = blockFactory.apply(properties.setId(id));
+
+		return Registry.register(BuiltInRegistries.BLOCK, id, block);
 	}
 
 	public static void initialize() {

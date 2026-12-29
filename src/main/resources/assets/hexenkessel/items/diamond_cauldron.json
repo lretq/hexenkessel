@@ -1,6 +1,6 @@
 {
 	"model": {
 		"type": "minecraft:model",
-		"model": "hexenkessel:block/diamond_cauldron_empty"
+		"model": "hexenkessel:block/diamond_cauldron"
 	}
 }

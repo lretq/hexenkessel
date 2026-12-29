@@ -6,7 +6,7 @@
 		"1": "minecraft:block/soul_campfire_fire",
 		"2": "minecraft:block/soul_campfire_log_lit",
 		"3": "hexenkessel:block/cauldron_mount",
-		"particle": "Modfest Sidequest/Assets/campfire_log"
+		"particle": "hexenkessel:block/campfire_mount"
 	},
 	"elements": [
 		{
