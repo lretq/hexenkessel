@@ -1,0 +1,8 @@
+{
+	"variants": {
+		"level=0": { "model": "hexenkessel:block/gold_cauldron_empty" },
+		"level=1": { "model": "hexenkessel:block/gold_cauldron_empty" },
+		"level=2": { "model": "hexenkessel:block/gold_cauldron_empty" },
+		"level=3": { "model": "hexenkessel:block/gold_cauldron_empty" }
+	}
+}

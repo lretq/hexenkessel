@@ -1,2 +1,7 @@
 {
+	"block.hexenkessel.copper_cauldron": "Copper Cauldron",
+	"block.hexenkessel.gold_cauldron": "Gold Cauldron",
+	"block.hexenkessel.diamond_cauldron": "Diamond Cauldron",
+	"block.hexenkessel.netherite_cauldron": "Netherite Cauldron",
+	"item.hexenkessel.wooden_spoon": "Wooden Spoon"
 }
