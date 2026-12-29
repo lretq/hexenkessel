@@ -8,6 +8,7 @@ import net.minecraft.client.data.models.BlockModelGenerators;
 import net.minecraft.client.data.models.blockstates.BlockModelDefinitionGenerator;
 import net.minecraft.client.data.models.blockstates.MultiVariantGenerator;
 import net.minecraft.client.data.models.blockstates.PropertyDispatch;
+import net.minecraft.client.data.models.model.ModelLocationUtils;
 import net.minecraft.client.data.models.model.ModelTemplate;
 import net.minecraft.client.data.models.model.TextureMapping;
 import net.minecraft.client.data.models.model.TextureSlot;
@@ -21,9 +22,9 @@ import java.util.Optional;
 public class CampfireMountGenerator {
 	private static final TextureSlot CAULDRON = TextureSlot.create("3");
 
-	private static ModelTemplate template(int level) {
+	private static ModelTemplate template(Block block, int level) {
 		return new ModelTemplate(
-			Optional.of(HexenKessel.id("block/campfire_mount_cauldron_" + level)),
+			Optional.of(ModelLocationUtils.getModelLocation(block, "_cauldron_" + level)),
 			Optional.empty(),
 			CAULDRON);
 	}
@@ -33,11 +34,11 @@ public class CampfireMountGenerator {
 			new Material(HexenKessel.id("block/" + tier.getSerializedName() + "_cauldron")));
 	}
 
-	private static Identifier model(BlockModelGenerators generator, CauldronTier tier, int level) {
-		if (tier == CauldronTier.NONE) return HexenKessel.id("block/campfire_mount");
+	private static Identifier model(BlockModelGenerators generator, Block block, CauldronTier tier, int level) {
+		if (tier == CauldronTier.NONE) return ModelLocationUtils.getModelLocation(block);
 
-		return template(level).create(
-			HexenKessel.id("block/campfire_mount_" + tier.getSerializedName() + "_" + level),
+		return template(block, level).create(
+			ModelLocationUtils.getModelLocation(block, "_" + tier.getSerializedName() + "_" + level),
 			textures(tier),
 			generator.modelOutput);
 	}
@@ -46,7 +47,7 @@ public class CampfireMountGenerator {
 		return MultiVariantGenerator.dispatch(ModBlocks.CAMPFIRE_MOUNT)
 			.with(PropertyDispatch.initial(CampfireMountBlock.TIER, CampfireMountBlock.LEVEL)
 				.generate((tier, level) -> BlockModelGenerators.plainVariant(
-					model(generator, tier, level)
+					model(generator, block, tier, level)
 				)))
 			.with(PropertyDispatch.modify(CampfireMountBlock.FACING)
 				.select(Direction.NORTH, variant -> variant)
