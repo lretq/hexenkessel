@@ -8,7 +8,7 @@
 		"3": "hexenkessel:block/copper_cauldron",
 		"4": "hexenkessel:block/cauldron_fluid",
 		"5": "hexenkessel:block/cauldron_mount",
-		"particle": "campfire_mount_cauldron_2.json"
+		"particle": "hexenkessel:block/cauldron_mount"
 	},
 	"elements": [
 		{
