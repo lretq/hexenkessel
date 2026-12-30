@@ -2,9 +2,9 @@
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "minecraft:block/campfire_log",
-		"1": "minecraft:block/soul_campfire_fire",
-		"2": "minecraft:block/soul_campfire_log_lit",
+		"0": "block/campfire_log",
+		"1": "block/soul_campfire_fire",
+		"2": "block/soul_campfire_log_lit",
 		"3": "hexenkessel:block/copper_cauldron",
 		"4": "hexenkessel:block/cauldron_mount",
 		"particle": "hexenkessel:block/cauldron_mount"
@@ -446,9 +446,9 @@
 			"to": [13, 28, 8],
 			"rotation": {"angle": 0, "axis": "y", "origin": [3, 22, 6]},
 			"faces": {
-				"north": {"uv": [9.5, 3.75, 11.25, 5], "texture": "#4"},
+				"north": {"uv": [9.5, 3.75, 11.25, 4.75], "texture": "#4"},
 				"east": {"uv": [0, 0, 0, 6], "texture": "#missing"},
-				"south": {"uv": [9.5, 3.75, 11.25, 5], "texture": "#4"},
+				"south": {"uv": [9.5, 3.75, 11.25, 4.75], "texture": "#4"},
 				"west": {"uv": [2, 0, 2, 6], "texture": "#missing"},
 				"up": {"uv": [0, 2, 10, 2], "texture": "#missing"},
 				"down": {"uv": [0, 0, 10, 0], "texture": "#missing"}

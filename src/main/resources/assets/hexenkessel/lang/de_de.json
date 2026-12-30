@@ -1,0 +1,9 @@
+{
+	"block.hexenkessel.copper_cauldron": "Kupferkessel",
+	"block.hexenkessel.gold_cauldron": "Goldkessel",
+	"block.hexenkessel.diamond_cauldron": "Diamantenkessel",
+	"block.hexenkessel.netherite_cauldron": "Netherite-Kessel",
+	"item.hexenkessel.wooden_spoon": "Holzkelle",
+	"block.hexenkessel.campfire_mount": "Lagerfeuerkesselhalterung",
+	"item.hexenkessel.witch_hat": "Hexenhut"
+}
