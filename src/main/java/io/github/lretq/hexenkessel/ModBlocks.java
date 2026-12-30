@@ -1,5 +1,6 @@
 package io.github.lretq.hexenkessel;
 
+import io.github.lretq.hexenkessel.blocks.BaseCauldronBlock;
 import io.github.lretq.hexenkessel.blocks.CampfireMountBlock;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
@@ -19,25 +20,25 @@ import java.util.function.Function;
 public class ModBlocks {
 	public static final Block COPPER_CAULDRON = register(
 		ModBlockIds.COPPER_CAULDRON,
-		Block::new,
+		BaseCauldronBlock::new,
 		cauldronProperties(3.0F, 6.0F)
 	);
 
 	public static final Block GOLD_CAULDRON = register(
 		ModBlockIds.GOLD_CAULDRON,
-		Block::new,
+		BaseCauldronBlock::new,
 		cauldronProperties(3.0F, 6.0F)
 	);
 
 	public static final Block DIAMOND_CAULDRON = register(
 		ModBlockIds.DIAMOND_CAULDRON,
-		Block::new,
+		BaseCauldronBlock::new,
 		cauldronProperties(5.0F, 6.0F)
 	);
 
 	public static final Block NETHERITE_CAULDRON = register(
 		ModBlockIds.NETHERITE_CAULDRON,
-		Block::new,
+		BaseCauldronBlock::new,
 		cauldronProperties(50.0F, 1200.0F),
 		new Item.Properties().fireResistant()
 	);

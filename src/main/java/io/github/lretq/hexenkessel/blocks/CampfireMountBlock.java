@@ -1,5 +1,6 @@
 package io.github.lretq.hexenkessel.blocks;
 
+import io.github.lretq.hexenkessel.ModBlockEntities;
 import io.github.lretq.hexenkessel.mixin.DoublePlantBlockInvoker;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -18,6 +19,8 @@ import net.minecraft.world.level.block.BaseEntityBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityTicker;
+import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
@@ -49,12 +52,18 @@ public class CampfireMountBlock extends BaseEntityBlock {
 	private static final Map<Direction, VoxelShape> MOUNT_SHAPES =
 		Shapes.rotateHorizontal(
 			Shapes.or(
+				Block.box(5, 0, 0, 11, 1, 16),
+				Block.box(0, 3, 1, 16, 7, 5),
+				Block.box(11, 0, 0, 15, 4, 16),
+				Block.box(0, 3, 11, 16, 7, 15),
+				Block.box(1, 0, 0, 5, 4, 16),
 				Block.box(1, 0, 0, 5, 4, 16),
 				Block.box(0, 3, 11, 16, 7, 15),
 				Block.box(11, 0, 0, 15, 4, 16),
 				Block.box(0, 3, 1, 16, 7, 5),
 				Block.box(5, 0, 0, 11, 1, 16),
-				Block.box(-0.8, 27.9, 7, 17, 29.9, 9)
+				Block.box(5.2, 27.9, 7, 17, 29.9, 9),
+				Block.box(-1.6, 28, 7.1, 5.2, 29.8, 8.9)
 			)
 		);
 
@@ -89,7 +98,8 @@ public class CampfireMountBlock extends BaseEntityBlock {
 				Block.box(3, 21, 5.5, 4, 22, 6.5),
 				Block.box(12, 22, 6.5, 13, 23, 9.5),
 				Block.box(3, 21, 9.5, 4, 22, 10.5),
-				Block.box(-0.8, 27.9, 7, 17, 29.9, 9)
+				Block.box(-1.6, 28, 7.1, 5.2, 29.8, 8.9),
+				Block.box(5.2, 27.9, 7, 17, 29.9, 9)
 			)
 		);
 
@@ -179,12 +189,16 @@ public class CampfireMountBlock extends BaseEntityBlock {
 		return super.playerWillDestroy(level, pos, state, player);
 	}
 
-	@Override
-	protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+	// unclipped shape
+	public VoxelShape fullShape(BlockState state) {
 		var shapes = state.getValue(TIER) == CauldronTier.NONE ? MOUNT_SHAPES : CAULDRON_SHAPES;
 		VoxelShape shape = shapes.get(state.getValue(FACING));
-		if (state.getValue(HALF) == DoubleBlockHalf.UPPER) shape = shape.move(0, -1, 0);
-		return shape;
+		return state.getValue(HALF) == DoubleBlockHalf.UPPER ? shape.move(0, -1, 0) : shape;
+	}
+
+	@Override
+	protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
+		return Shapes.join(fullShape(state), Shapes.block(), BooleanOp.AND);
 	}
 
 	@Nullable
@@ -210,5 +224,11 @@ public class CampfireMountBlock extends BaseEntityBlock {
 
 		BlockState synced = state.setValue(HALF, other.getValue(HALF));
 		if (synced != other) level.setBlock(otherPos, synced, flags);
+	}
+
+	@Override
+	public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level level, BlockState state, BlockEntityType<T> type) {
+		if (!level.isClientSide() || type != ModBlockEntities.CAMPFIRE_MOUNT_ENTITY) return null;
+		return (lvl, pos, st, be) -> CampfireMountBlockEntity.clientTick(lvl, pos, st, (CampfireMountBlockEntity) be);
 	}
 }
