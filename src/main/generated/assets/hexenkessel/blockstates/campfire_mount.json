@@ -1,378 +1,753 @@
 {
   "variants": {
-    "facing=east,level=0,tier=copper": {
+    "facing=east,half=lower,level=0,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_0",
       "y": 90
     },
-    "facing=east,level=0,tier=diamond": {
+    "facing=east,half=lower,level=0,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_0",
       "y": 90
     },
-    "facing=east,level=0,tier=gold": {
+    "facing=east,half=lower,level=0,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_0",
       "y": 90
     },
-    "facing=east,level=0,tier=netherite": {
+    "facing=east,half=lower,level=0,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_0",
       "y": 90
     },
-    "facing=east,level=0,tier=none": {
+    "facing=east,half=lower,level=0,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 90
     },
-    "facing=east,level=1,tier=copper": {
+    "facing=east,half=lower,level=1,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_1",
       "y": 90
     },
-    "facing=east,level=1,tier=diamond": {
+    "facing=east,half=lower,level=1,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_1",
       "y": 90
     },
-    "facing=east,level=1,tier=gold": {
+    "facing=east,half=lower,level=1,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_1",
       "y": 90
     },
-    "facing=east,level=1,tier=netherite": {
+    "facing=east,half=lower,level=1,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_1",
       "y": 90
     },
-    "facing=east,level=1,tier=none": {
+    "facing=east,half=lower,level=1,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 90
     },
-    "facing=east,level=2,tier=copper": {
+    "facing=east,half=lower,level=2,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_2",
       "y": 90
     },
-    "facing=east,level=2,tier=diamond": {
+    "facing=east,half=lower,level=2,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_2",
       "y": 90
     },
-    "facing=east,level=2,tier=gold": {
+    "facing=east,half=lower,level=2,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_2",
       "y": 90
     },
-    "facing=east,level=2,tier=netherite": {
+    "facing=east,half=lower,level=2,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_2",
       "y": 90
     },
-    "facing=east,level=2,tier=none": {
+    "facing=east,half=lower,level=2,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 90
     },
-    "facing=east,level=3,tier=copper": {
+    "facing=east,half=lower,level=3,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_3",
       "y": 90
     },
-    "facing=east,level=3,tier=diamond": {
+    "facing=east,half=lower,level=3,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_3",
       "y": 90
     },
-    "facing=east,level=3,tier=gold": {
+    "facing=east,half=lower,level=3,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_3",
       "y": 90
     },
-    "facing=east,level=3,tier=netherite": {
+    "facing=east,half=lower,level=3,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_3",
       "y": 90
     },
-    "facing=east,level=3,tier=none": {
+    "facing=east,half=lower,level=3,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 90
     },
-    "facing=east,level=4,tier=copper": {
+    "facing=east,half=lower,level=4,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_4",
       "y": 90
     },
-    "facing=east,level=4,tier=diamond": {
+    "facing=east,half=lower,level=4,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_4",
       "y": 90
     },
-    "facing=east,level=4,tier=gold": {
+    "facing=east,half=lower,level=4,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_4",
       "y": 90
     },
-    "facing=east,level=4,tier=netherite": {
+    "facing=east,half=lower,level=4,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_4",
       "y": 90
     },
-    "facing=east,level=4,tier=none": {
+    "facing=east,half=lower,level=4,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 90
     },
-    "facing=north,level=0,tier=copper": {
+    "facing=east,half=upper,level=0,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=0,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=0,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=0,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=0,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=1,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=1,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=1,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=1,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=1,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=2,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=2,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=2,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=2,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=2,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=3,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=3,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=3,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=3,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=3,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=4,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=4,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=4,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=4,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=east,half=upper,level=4,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 90
+    },
+    "facing=north,half=lower,level=0,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_0"
     },
-    "facing=north,level=0,tier=diamond": {
+    "facing=north,half=lower,level=0,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_0"
     },
-    "facing=north,level=0,tier=gold": {
+    "facing=north,half=lower,level=0,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_0"
     },
-    "facing=north,level=0,tier=netherite": {
+    "facing=north,half=lower,level=0,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_0"
     },
-    "facing=north,level=0,tier=none": {
+    "facing=north,half=lower,level=0,tier=none": {
       "model": "hexenkessel:block/campfire_mount"
     },
-    "facing=north,level=1,tier=copper": {
+    "facing=north,half=lower,level=1,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_1"
     },
-    "facing=north,level=1,tier=diamond": {
+    "facing=north,half=lower,level=1,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_1"
     },
-    "facing=north,level=1,tier=gold": {
+    "facing=north,half=lower,level=1,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_1"
     },
-    "facing=north,level=1,tier=netherite": {
+    "facing=north,half=lower,level=1,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_1"
     },
-    "facing=north,level=1,tier=none": {
+    "facing=north,half=lower,level=1,tier=none": {
       "model": "hexenkessel:block/campfire_mount"
     },
-    "facing=north,level=2,tier=copper": {
+    "facing=north,half=lower,level=2,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_2"
     },
-    "facing=north,level=2,tier=diamond": {
+    "facing=north,half=lower,level=2,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_2"
     },
-    "facing=north,level=2,tier=gold": {
+    "facing=north,half=lower,level=2,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_2"
     },
-    "facing=north,level=2,tier=netherite": {
+    "facing=north,half=lower,level=2,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_2"
     },
-    "facing=north,level=2,tier=none": {
+    "facing=north,half=lower,level=2,tier=none": {
       "model": "hexenkessel:block/campfire_mount"
     },
-    "facing=north,level=3,tier=copper": {
+    "facing=north,half=lower,level=3,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_3"
     },
-    "facing=north,level=3,tier=diamond": {
+    "facing=north,half=lower,level=3,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_3"
     },
-    "facing=north,level=3,tier=gold": {
+    "facing=north,half=lower,level=3,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_3"
     },
-    "facing=north,level=3,tier=netherite": {
+    "facing=north,half=lower,level=3,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_3"
     },
-    "facing=north,level=3,tier=none": {
+    "facing=north,half=lower,level=3,tier=none": {
       "model": "hexenkessel:block/campfire_mount"
     },
-    "facing=north,level=4,tier=copper": {
+    "facing=north,half=lower,level=4,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_4"
     },
-    "facing=north,level=4,tier=diamond": {
+    "facing=north,half=lower,level=4,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_4"
     },
-    "facing=north,level=4,tier=gold": {
+    "facing=north,half=lower,level=4,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_4"
     },
-    "facing=north,level=4,tier=netherite": {
+    "facing=north,half=lower,level=4,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_4"
     },
-    "facing=north,level=4,tier=none": {
+    "facing=north,half=lower,level=4,tier=none": {
       "model": "hexenkessel:block/campfire_mount"
     },
-    "facing=south,level=0,tier=copper": {
+    "facing=north,half=upper,level=0,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=0,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=0,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=0,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=0,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=1,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=1,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=1,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=1,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=1,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=2,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=2,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=2,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=2,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=2,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=3,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=3,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=3,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=3,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=3,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=4,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=4,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=4,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=4,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=north,half=upper,level=4,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper"
+    },
+    "facing=south,half=lower,level=0,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_0",
       "y": 180
     },
-    "facing=south,level=0,tier=diamond": {
+    "facing=south,half=lower,level=0,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_0",
       "y": 180
     },
-    "facing=south,level=0,tier=gold": {
+    "facing=south,half=lower,level=0,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_0",
       "y": 180
     },
-    "facing=south,level=0,tier=netherite": {
+    "facing=south,half=lower,level=0,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_0",
       "y": 180
     },
-    "facing=south,level=0,tier=none": {
+    "facing=south,half=lower,level=0,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 180
     },
-    "facing=south,level=1,tier=copper": {
+    "facing=south,half=lower,level=1,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_1",
       "y": 180
     },
-    "facing=south,level=1,tier=diamond": {
+    "facing=south,half=lower,level=1,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_1",
       "y": 180
     },
-    "facing=south,level=1,tier=gold": {
+    "facing=south,half=lower,level=1,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_1",
       "y": 180
     },
-    "facing=south,level=1,tier=netherite": {
+    "facing=south,half=lower,level=1,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_1",
       "y": 180
     },
-    "facing=south,level=1,tier=none": {
+    "facing=south,half=lower,level=1,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 180
     },
-    "facing=south,level=2,tier=copper": {
+    "facing=south,half=lower,level=2,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_2",
       "y": 180
     },
-    "facing=south,level=2,tier=diamond": {
+    "facing=south,half=lower,level=2,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_2",
       "y": 180
     },
-    "facing=south,level=2,tier=gold": {
+    "facing=south,half=lower,level=2,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_2",
       "y": 180
     },
-    "facing=south,level=2,tier=netherite": {
+    "facing=south,half=lower,level=2,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_2",
       "y": 180
     },
-    "facing=south,level=2,tier=none": {
+    "facing=south,half=lower,level=2,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 180
     },
-    "facing=south,level=3,tier=copper": {
+    "facing=south,half=lower,level=3,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_3",
       "y": 180
     },
-    "facing=south,level=3,tier=diamond": {
+    "facing=south,half=lower,level=3,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_3",
       "y": 180
     },
-    "facing=south,level=3,tier=gold": {
+    "facing=south,half=lower,level=3,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_3",
       "y": 180
     },
-    "facing=south,level=3,tier=netherite": {
+    "facing=south,half=lower,level=3,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_3",
       "y": 180
     },
-    "facing=south,level=3,tier=none": {
+    "facing=south,half=lower,level=3,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 180
     },
-    "facing=south,level=4,tier=copper": {
+    "facing=south,half=lower,level=4,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_4",
       "y": 180
     },
-    "facing=south,level=4,tier=diamond": {
+    "facing=south,half=lower,level=4,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_4",
       "y": 180
     },
-    "facing=south,level=4,tier=gold": {
+    "facing=south,half=lower,level=4,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_4",
       "y": 180
     },
-    "facing=south,level=4,tier=netherite": {
+    "facing=south,half=lower,level=4,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_4",
       "y": 180
     },
-    "facing=south,level=4,tier=none": {
+    "facing=south,half=lower,level=4,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 180
     },
-    "facing=west,level=0,tier=copper": {
+    "facing=south,half=upper,level=0,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=0,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=0,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=0,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=0,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=1,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=1,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=1,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=1,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=1,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=2,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=2,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=2,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=2,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=2,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=3,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=3,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=3,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=3,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=3,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=4,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=4,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=4,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=4,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=south,half=upper,level=4,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 180
+    },
+    "facing=west,half=lower,level=0,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_0",
       "y": 270
     },
-    "facing=west,level=0,tier=diamond": {
+    "facing=west,half=lower,level=0,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_0",
       "y": 270
     },
-    "facing=west,level=0,tier=gold": {
+    "facing=west,half=lower,level=0,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_0",
       "y": 270
     },
-    "facing=west,level=0,tier=netherite": {
+    "facing=west,half=lower,level=0,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_0",
       "y": 270
     },
-    "facing=west,level=0,tier=none": {
+    "facing=west,half=lower,level=0,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 270
     },
-    "facing=west,level=1,tier=copper": {
+    "facing=west,half=lower,level=1,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_1",
       "y": 270
     },
-    "facing=west,level=1,tier=diamond": {
+    "facing=west,half=lower,level=1,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_1",
       "y": 270
     },
-    "facing=west,level=1,tier=gold": {
+    "facing=west,half=lower,level=1,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_1",
       "y": 270
     },
-    "facing=west,level=1,tier=netherite": {
+    "facing=west,half=lower,level=1,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_1",
       "y": 270
     },
-    "facing=west,level=1,tier=none": {
+    "facing=west,half=lower,level=1,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 270
     },
-    "facing=west,level=2,tier=copper": {
+    "facing=west,half=lower,level=2,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_2",
       "y": 270
     },
-    "facing=west,level=2,tier=diamond": {
+    "facing=west,half=lower,level=2,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_2",
       "y": 270
     },
-    "facing=west,level=2,tier=gold": {
+    "facing=west,half=lower,level=2,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_2",
       "y": 270
     },
-    "facing=west,level=2,tier=netherite": {
+    "facing=west,half=lower,level=2,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_2",
       "y": 270
     },
-    "facing=west,level=2,tier=none": {
+    "facing=west,half=lower,level=2,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 270
     },
-    "facing=west,level=3,tier=copper": {
+    "facing=west,half=lower,level=3,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_3",
       "y": 270
     },
-    "facing=west,level=3,tier=diamond": {
+    "facing=west,half=lower,level=3,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_3",
       "y": 270
     },
-    "facing=west,level=3,tier=gold": {
+    "facing=west,half=lower,level=3,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_3",
       "y": 270
     },
-    "facing=west,level=3,tier=netherite": {
+    "facing=west,half=lower,level=3,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_3",
       "y": 270
     },
-    "facing=west,level=3,tier=none": {
+    "facing=west,half=lower,level=3,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
       "y": 270
     },
-    "facing=west,level=4,tier=copper": {
+    "facing=west,half=lower,level=4,tier=copper": {
       "model": "hexenkessel:block/campfire_mount_copper_4",
       "y": 270
     },
-    "facing=west,level=4,tier=diamond": {
+    "facing=west,half=lower,level=4,tier=diamond": {
       "model": "hexenkessel:block/campfire_mount_diamond_4",
       "y": 270
     },
-    "facing=west,level=4,tier=gold": {
+    "facing=west,half=lower,level=4,tier=gold": {
       "model": "hexenkessel:block/campfire_mount_gold_4",
       "y": 270
     },
-    "facing=west,level=4,tier=netherite": {
+    "facing=west,half=lower,level=4,tier=netherite": {
       "model": "hexenkessel:block/campfire_mount_netherite_4",
       "y": 270
     },
-    "facing=west,level=4,tier=none": {
+    "facing=west,half=lower,level=4,tier=none": {
       "model": "hexenkessel:block/campfire_mount",
+      "y": 270
+    },
+    "facing=west,half=upper,level=0,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=0,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=0,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=0,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=0,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=1,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=1,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=1,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=1,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=1,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=2,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=2,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=2,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=2,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=2,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=3,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=3,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=3,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=3,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=3,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=4,tier=copper": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=4,tier=diamond": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=4,tier=gold": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=4,tier=netherite": {
+      "model": "hexenkessel:block/campfire_mount_upper",
+      "y": 270
+    },
+    "facing=west,half=upper,level=4,tier=none": {
+      "model": "hexenkessel:block/campfire_mount_upper",
       "y": 270
     }
   }

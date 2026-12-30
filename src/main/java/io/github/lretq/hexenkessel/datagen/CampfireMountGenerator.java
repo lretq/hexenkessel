@@ -16,6 +16,7 @@ import net.minecraft.client.resources.model.sprite.Material;
 import net.minecraft.core.Direction;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 
 import java.util.Optional;
 
@@ -45,9 +46,10 @@ public class CampfireMountGenerator {
 
 	private static BlockModelDefinitionGenerator blockStates(BlockModelGenerators generator, Block block) {
 		return MultiVariantGenerator.dispatch(ModBlocks.CAMPFIRE_MOUNT)
-			.with(PropertyDispatch.initial(CampfireMountBlock.TIER, CampfireMountBlock.LEVEL)
-				.generate((tier, level) -> BlockModelGenerators.plainVariant(
-					model(generator, block, tier, level)
+			.with(PropertyDispatch.initial(CampfireMountBlock.TIER, CampfireMountBlock.LEVEL, CampfireMountBlock.HALF)
+				.generate((tier, level, half) -> BlockModelGenerators.plainVariant(
+					half == DoubleBlockHalf.UPPER ? HexenKessel.id("block/campfire_mount_upper")
+						: model(generator, block, tier, level)
 				)))
 			.with(PropertyDispatch.modify(CampfireMountBlock.FACING)
 				.select(Direction.NORTH, variant -> variant)

@@ -18,5 +18,6 @@ public class HexenKessel implements ModInitializer {
 		LOGGER.info("pretty pink princess ponies prancing perpendicular");
 		ModItems.initialize();
 		ModBlocks.initialize();
+		ModBlockEntities.initialize();
 	}
 }
