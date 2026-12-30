@@ -15,6 +15,7 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
+import java.util.List;
 import java.util.function.Function;
 
 public class ModBlocks {
@@ -43,12 +44,20 @@ public class ModBlocks {
 		new Item.Properties().fireResistant()
 	);
 
+	public static final List<Block> CAULDRON_BLOCKS = List.of(
+		COPPER_CAULDRON,
+		GOLD_CAULDRON,
+		DIAMOND_CAULDRON,
+		NETHERITE_CAULDRON
+	);
+
 	public static final Block CAMPFIRE_MOUNT = register(
 		ModBlockIds.CAMPFIRE_MOUNT,
 		CampfireMountBlock::new,
 		BlockBehaviour.Properties.of()
 			.noOcclusion()
 			.lightLevel(CampfireMountBlock.LIGHT_EMISSION)
+			.strength(1.5F)
 	);
 
 	private static BlockBehaviour.Properties cauldronProperties(float destroyTime, float explosionResistance) {

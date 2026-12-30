@@ -1,10 +1,7 @@
 package io.github.lretq.hexenkessel;
 
-import net.minecraft.core.registries.Registries;
 import net.minecraft.references.BlockItemId;
 import net.minecraft.resources.Identifier;
-import net.minecraft.resources.ResourceKey;
-import net.minecraft.world.level.block.Block;
 
 public class ModBlockIds {
 	public static final BlockItemId COPPER_CAULDRON = create("copper_cauldron");

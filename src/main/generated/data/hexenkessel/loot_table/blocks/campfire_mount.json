@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "hexenkessel:campfire_mount",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "hexenkessel:campfire_mount"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

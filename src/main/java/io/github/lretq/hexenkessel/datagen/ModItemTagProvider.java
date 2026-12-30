@@ -16,7 +16,7 @@ public class ModItemTagProvider extends FabricTagsProvider.ItemTagsProvider {
 
 	@Override
 	protected void addTags(HolderLookup.Provider registries) {
-		builder(ModTags.CAULDRONS)
+		builder(ModTags.CAULDRON_ITEMS)
 			.add(ModBlockIds.COPPER_CAULDRON.item())
 			.add(ModBlockIds.DIAMOND_CAULDRON.item())
 			.add(ModBlockIds.GOLD_CAULDRON.item())
